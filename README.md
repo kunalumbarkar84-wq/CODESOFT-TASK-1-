@@ -1,77 +1,56 @@
-# CODSOFT — Task 1: Titanic Survival Prediction
+# NeuralNest
 
-Data Science internship task from **CodSoft**. Builds a machine learning
-pipeline on the classic Titanic dataset that predicts whether a passenger
-survived the disaster based on features such as age, sex, ticket class,
-fare, and family size.
+A modern, fully responsive marketing site for **NeuralNest** — a tech-focused
+platform for AI tools, programming tutorials, and student learning resources.
 
-## Dataset
+Built with plain **HTML, CSS, and JavaScript** — no frameworks, no build step.
 
-`data/titanic.csv` — 891 passengers with the following columns:
+## Highlights
 
-| Column      | Description                                           |
-|-------------|-------------------------------------------------------|
-| PassengerId | Unique passenger ID                                   |
-| Survived    | Target (0 = did not survive, 1 = survived)            |
-| Pclass      | Ticket class (1st / 2nd / 3rd)                        |
-| Name, Sex   | Passenger name and gender                             |
-| Age         | Age in years                                          |
-| SibSp       | # of siblings / spouses aboard                        |
-| Parch       | # of parents / children aboard                        |
-| Ticket      | Ticket number                                         |
-| Fare        | Fare paid                                             |
-| Cabin       | Cabin number (mostly missing)                         |
-| Embarked    | Port of embarkation (C / Q / S)                       |
+- Clean, futuristic, minimal UI with a dark theme and purple → blue gradient accents
+- Sticky navbar with smooth scrolling and active-section highlighting
+- Mobile-first responsive layout (Flexbox + CSS Grid) with a hamburger menu
+- Animated hero with gradient blobs, a grid overlay, and counting stat tiles
+- Reveal-on-scroll animations (`IntersectionObserver`), animated buttons & cards
+- Accessible: semantic HTML5, skip link, aria attributes, keyboard-friendly
+- Contact form with client-side validation and inline error messages
+- SEO-friendly: meta description, keywords, Open Graph tags, semantic landmarks
+- Zero dependencies (just one Google Fonts stylesheet)
 
-Source: [datasciencedojo/datasets](https://github.com/datasciencedojo/datasets/blob/master/titanic.csv).
+## Sections
 
-## Approach
+1. **Home / Hero** — tagline "Build Your Future with AI" + CTA buttons (Get Started, Explore) + stats
+2. **About** — intro, mission, vision, and an animated orbit visual
+3. **Services** — AI Tools, Coding Tutorials, Student Resources
+4. **Blog** — card layout for articles (title, image, description, read-more)
+5. **Contact** — validated form (Name, Email, Message) + social media icons
+6. **Footer** — link columns, copyright, and back-to-top button
 
-1. **Feature engineering** — derive `FamilySize`, `IsAlone`, `Title` (extracted
-   from `Name`), and `HasCabin`.
-2. **Preprocessing pipeline** (`sklearn.compose.ColumnTransformer`):
-   - Numeric: median imputation + standard scaling.
-   - Categorical: most-frequent imputation + one-hot encoding.
-3. **Models compared**:
-   - Logistic Regression (`max_iter=1000`)
-   - Random Forest (`n_estimators=300`, `max_depth=6`)
-4. **Evaluation** on a stratified 80/20 train/test split: accuracy,
-   precision, recall, F1, and ROC-AUC. Best model (by F1) is persisted to
-   `outputs/best_model.joblib`.
-
-## Results
-
-Stratified hold-out test set (179 passengers):
-
-| Model               | Accuracy | Precision | Recall | F1     | ROC-AUC |
-|---------------------|----------|-----------|--------|--------|---------|
-| Logistic Regression | 0.8324   | 0.8000    | 0.7536 | 0.7761 | 0.8715  |
-| Random Forest       | 0.8212   | 0.8246    | 0.6812 | 0.7460 | 0.8511  |
-
-Logistic Regression was selected as the best model by F1-score.
-
-## Run it
-
-```bash
-pip install -r requirements.txt
-python titanic_survival_prediction.py --data data/titanic.csv --output outputs/
-```
-
-Artifacts written to `outputs/`:
-
-- `metrics.txt` — full classification report for each model
-- `confusion_matrix_<model>.png` — confusion matrices
-- `feature_importance_random_forest.png` — top Random Forest feature importances
-- `best_model.joblib` — pickled best pipeline (preprocessor + classifier)
-
-## Project layout
+## Project structure
 
 ```
 .
-├── data/
-│   └── titanic.csv
-├── titanic_survival_prediction.py
-├── requirements.txt
-├── .gitignore
+├── index.html              # semantic markup for all sections
+├── assets/
+│   ├── css/
+│   │   └── styles.css      # design tokens, components, responsive rules
+│   └── js/
+│       └── main.js         # navbar, reveals, counters, form, back-to-top
 └── README.md
 ```
+
+## Run locally
+
+The site is static — open `index.html` directly, or serve the folder:
+
+```bash
+# any static server works, e.g.:
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
+
+## Browser support
+
+Targets evergreen browsers (Chrome, Edge, Firefox, Safari). Uses
+`backdrop-filter`, CSS Grid, and `IntersectionObserver`. Respects
+`prefers-reduced-motion`.

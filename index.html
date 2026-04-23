@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0620" />
+  <meta name="description" content="NeuralNest — a futuristic platform for AI tools, programming tutorials, and student learning resources. Build your future with AI." />
+  <meta name="keywords" content="NeuralNest, AI, machine learning, programming, coding tutorials, student resources, EdTech" />
+  <meta name="author" content="NeuralNest" />
+
+  <meta property="og:title" content="NeuralNest — Build Your Future with AI" />
+  <meta property="og:description" content="A tech-focused platform for AI, programming, and student learning resources." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://neuralnest.example.com" />
+
+  <title>NeuralNest — Build Your Future with AI</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='%238b5cf6'/><stop offset='1' stop-color='%2338bdf8'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='url(%23g)'/><path d='M20 44V20h6l12 16V20h6v24h-6L26 28v16z' fill='white'/></svg>" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="NeuralNest home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">Neural<span>Nest</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Get Started</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="container hero-inner">
+        <span class="eyebrow">Next-gen learning platform</span>
+        <h1 class="hero-title">
+          Build Your Future <span class="gradient-text">with AI</span>
+        </h1>
+        <p class="hero-sub">
+          NeuralNest brings together cutting-edge AI tools, hands-on coding tutorials,
+          and curated student resources — all in one futuristic home.
+        </p>
+        <div class="hero-cta">
+          <a href="#services" class="btn btn-primary">Get Started</a>
+          <a href="#about" class="btn btn-ghost">Explore</a>
+        </div>
+        <ul class="hero-stats" role="list">
+          <li><strong data-count="120">0</strong><span>AI Tools</span></li>
+          <li><strong data-count="450">0</strong><span>Tutorials</span></li>
+          <li><strong data-count="25000">0</strong><span>Students</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container grid-2 reveal">
+        <div>
+          <span class="eyebrow">About NeuralNest</span>
+          <h2>Where curiosity meets intelligence.</h2>
+          <p>
+            NeuralNest is a tech-focused platform built for the next generation of
+            creators. We turn abstract AI concepts into hands-on playgrounds, ship
+            beginner-to-advanced programming tutorials, and curate the resources
+            students actually need — without the noise.
+          </p>
+          <div class="mission-grid">
+            <div class="mission-card">
+              <div class="mission-icon" aria-hidden="true">◎</div>
+              <h3>Our Mission</h3>
+              <p>Make world-class AI and programming education accessible to every learner, everywhere.</p>
+            </div>
+            <div class="mission-card">
+              <div class="mission-icon" aria-hidden="true">✦</div>
+              <h3>Our Vision</h3>
+              <p>A future where building with AI is as natural as writing an essay — and twice as creative.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual" aria-hidden="true">
+          <div class="orbit">
+            <div class="orbit-core">AI</div>
+            <span class="orbit-dot d1"></span>
+            <span class="orbit-dot d2"></span>
+            <span class="orbit-dot d3"></span>
+            <span class="orbit-dot d4"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What we offer</span>
+          <h2>Services built for modern learners</h2>
+          <p class="section-sub">Three pillars. One platform. Infinite projects to build.</p>
+        </div>
+        <div class="cards">
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.39 4.84L20 9l-4 3.9.94 5.5L12 15.77 7.06 18.4 8 12.9 4 9l5.61-1.16L12 3z"/></svg>
+            </div>
+            <h3>AI Tools</h3>
+            <p>Playgrounds for LLMs, vision, and speech — plug your API keys and ship prototypes in minutes.</p>
+            <ul class="card-list">
+              <li>LLM sandboxes & prompt labs</li>
+              <li>Computer vision demos</li>
+              <li>No-setup Jupyter environments</li>
+            </ul>
+          </article>
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="8 6 2 12 8 18"/><polyline points="16 6 22 12 16 18"/></svg>
+            </div>
+            <h3>Coding Tutorials</h3>
+            <p>Structured, project-first tracks from Python fundamentals to production-grade machine learning.</p>
+            <ul class="card-list">
+              <li>Python, JavaScript, SQL</li>
+              <li>ML, deep learning, MLOps</li>
+              <li>Full-stack web + mobile</li>
+            </ul>
+          </article>
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13.5"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+            </div>
+            <h3>Student Resources</h3>
+            <p>Cheatsheets, interview kits, and curated reading lists — handpicked by engineers and educators.</p>
+            <ul class="card-list">
+              <li>DSA & system design kits</li>
+              <li>Resume & portfolio templates</li>
+              <li>Scholarship & internship tracker</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section class="section" id="blog">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">From the blog</span>
+          <h2>Latest articles & guides</h2>
+          <p class="section-sub">Ideas, walkthroughs, and field notes from the NeuralNest community.</p>
+        </div>
+        <div class="cards">
+          <article class="card blog-card reveal">
+            <div class="blog-image blog-img-1" role="img" aria-label="Abstract neural network visualization"></div>
+            <div class="card-body">
+              <span class="tag">AI</span>
+              <h3>Prompt engineering: a mental model that finally clicks</h3>
+              <p>Stop memorizing tricks. Learn the three questions that turn any LLM into a reliable collaborator.</p>
+              <a href="#" class="read-more">Read article →</a>
+            </div>
+          </article>
+          <article class="card blog-card reveal">
+            <div class="blog-image blog-img-2" role="img" aria-label="Laptop with code on screen"></div>
+            <div class="card-body">
+              <span class="tag">Programming</span>
+              <h3>From zero to first ML project in 30 days</h3>
+              <p>A realistic roadmap — tools, datasets, and projects you can actually finish alongside school or work.</p>
+              <a href="#" class="read-more">Read article →</a>
+            </div>
+          </article>
+          <article class="card blog-card reveal">
+            <div class="blog-image blog-img-3" role="img" aria-label="Student studying with books and laptop"></div>
+            <div class="card-body">
+              <span class="tag">Students</span>
+              <h3>How to land your first tech internship in 2025</h3>
+              <p>Applications, portfolios, and outreach scripts that get replies — written by people who hire interns.</p>
+              <a href="#" class="read-more">Read article →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container grid-2 reveal">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h2>Let's build something together.</h2>
+          <p>Have a question, collaboration idea, or feedback? Drop us a note — we read every message.</p>
+          <ul class="contact-meta" role="list">
+            <li><span>Email</span> hello@neuralnest.io</li>
+            <li><span>Discord</span> neuralnest.community</li>
+            <li><span>Location</span> Remote · Worldwide</li>
+          </ul>
+          <div class="socials" aria-label="Social media">
+            <a href="#" class="social" aria-label="Twitter / X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 3H21l-6.54 7.47L22 21h-6.77l-4.72-6.18L4.8 21H2l7-7.99L2 3h6.91l4.26 5.63L18.24 3zM17.1 19h1.8L7 5H5.1l12 14z"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.75 1.19 1.75 1.19 1.02 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.72 0-1.26.45-2.29 1.19-3.1-.12-.3-.52-1.49.11-3.1 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.61.23 2.8.12 3.1.74.81 1.18 1.84 1.18 3.1 0 4.45-2.7 5.42-5.27 5.71.41.35.78 1.05.78 2.13v3.16c0 .31.2.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 2.5 6 2.5 2.5 0 0 1 4.98 3.5zM3 8.75h4v12H3v-12zM9 8.75h3.8v1.64h.06a4.17 4.17 0 0 1 3.75-2.06c4.01 0 4.75 2.64 4.75 6.08v6.34h-4v-5.62c0-1.34-.02-3.07-1.87-3.07-1.88 0-2.17 1.47-2.17 2.98v5.71h-4v-12z"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1C5 19.5 12 19.5 12 19.5s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM10 15.5v-7l6 3.5-6 3.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Ada Lovelace" required minlength="2" />
+            <small class="error" data-for="name"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="ada@example.com" required />
+            <small class="error" data-for="email"></small>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project…" required minlength="10"></textarea>
+            <small class="error" data-for="message"></small>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Send message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-text">Neural<span>Nest</span></span>
+        </a>
+        <p>Build your future with AI — one project at a time.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>Platform</h4>
+          <a href="#services">AI Tools</a>
+          <a href="#services">Tutorials</a>
+          <a href="#services">Resources</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#about">About</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> NeuralNest. All rights reserved.</p>
+      <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
